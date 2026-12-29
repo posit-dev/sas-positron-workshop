@@ -1,0 +1,10 @@
+{
+  "permission": {
+    "read": {
+      "*.sas": "allow"
+    },
+    "executeCode": {
+      "*": "allow"
+    }
+  }
+}
