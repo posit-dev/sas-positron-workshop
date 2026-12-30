@@ -3,7 +3,7 @@ library(haven)
 library(dplyr)
 library(ggplot2)
 
-heart <- read_sas("~/heart_risk.sas7bdat")
+heart <- read_sas("~/sas-positron-workshop/heart_risk.sas7bdat")
 
 by_age <- heart |>
   summarise(n = n(), pct_high = 100 * mean(high_chol), .by = age_group) |>

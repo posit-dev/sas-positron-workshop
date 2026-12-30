@@ -1,9 +1,10 @@
-/* Lab 5a: Hand your SAS dataset to R or Python
-   Run Lab 3 first. This saves its dataset to your home folder.
+/* Lab 5a: Hand your SAS dataset to R and Python
+   Run Lab 3 first. This saves its dataset to your workshop folder.
 
    1. Run the program to save the dataset.
-   2. Open this lab's R or Python file. Try the one you don't usually use.
-   3. Run it in the same Positron window and compare your Lab 4 numbers. */
+   2. Open r_analysis.R and python_analysis.py.
+   3. Run the R file, then the Python file, in the same Positron window.
+   4. Compare both sets of percentages with your Lab 4 numbers. */
 
 libname shared "/home/&POSIT_USER/sas-positron-workshop";
 

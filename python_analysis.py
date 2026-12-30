@@ -4,7 +4,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
 
-path = Path.home() / "heart_risk.sas7bdat"
+path = Path.home() / "sas-positron-workshop" / "heart_risk.sas7bdat"
 heart = pd.read_sas(path, encoding="utf-8")
 
 by_age = heart.groupby("age_group")["high_chol"].agg(n="size", pct_high="mean")
